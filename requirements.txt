@@ -1,0 +1,4 @@
+kivy
+scikit-learn
+pillow
+psycopg[binary]
